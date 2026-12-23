@@ -1,0 +1,288 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x6A4A8B19B4E01919",
+      "device": "xc7z020clg484-1",
+      "gen_directory": "../../../../DIV_UNIT_sim.gen/sources_1/bd/div_debug",
+      "name": "div_debug",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2026.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "vio_0": "",
+      "ila_0": "",
+      "div_unit_fixed_0": "",
+      "ilconcat_0": ""
+    },
+    "ports": {
+      "clk": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "div_debug_clk",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "vio_0": {
+        "vlnv": "xilinx.com:ip:vio:3.0",
+        "ip_revision": "28",
+        "xci_name": "div_debug_vio_0_0",
+        "xci_path": "ip\\div_debug_vio_0_0\\div_debug_vio_0_0.xci",
+        "inst_hier_path": "vio_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_NUM_PROBE_IN": {
+            "value": "5"
+          },
+          "C_NUM_PROBE_OUT": {
+            "value": "4"
+          },
+          "C_PROBE_IN3_WIDTH": {
+            "value": "4"
+          },
+          "C_PROBE_IN4_WIDTH": {
+            "value": "4"
+          },
+          "C_PROBE_OUT0_INIT_VAL": {
+            "value": "0x1"
+          },
+          "C_PROBE_OUT2_WIDTH": {
+            "value": "4"
+          },
+          "C_PROBE_OUT3_WIDTH": {
+            "value": "3"
+          }
+        }
+      },
+      "ila_0": {
+        "vlnv": "xilinx.com:ip:ila:6.2",
+        "ip_revision": "20",
+        "xci_name": "div_debug_ila_0_0",
+        "xci_path": "ip\\div_debug_ila_0_0\\div_debug_ila_0_0.xci",
+        "inst_hier_path": "ila_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_MONITOR_TYPE": {
+            "value": "Native"
+          },
+          "C_NUM_OF_PROBES": {
+            "value": "5"
+          },
+          "C_PROBE2_WIDTH": {
+            "value": "4"
+          },
+          "C_PROBE3_WIDTH": {
+            "value": "3"
+          },
+          "C_PROBE4_WIDTH": {
+            "value": "11"
+          },
+          "C_PROBE7_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE8_WIDTH": {
+            "value": "1"
+          }
+        }
+      },
+      "div_unit_fixed_0": {
+        "vlnv": "xilinx.com:module_ref:div_unit_fixed:1.0",
+        "ip_revision": "1",
+        "xci_name": "div_debug_div_unit_fixed_0_0",
+        "xci_path": "ip\\div_debug_div_unit_fixed_0_0\\div_debug_div_unit_fixed_0_0.xci",
+        "inst_hier_path": "div_unit_fixed_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "div_unit_fixed",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "div_debug_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "Start": {
+            "direction": "I"
+          },
+          "A": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "B": {
+            "direction": "I",
+            "left": "2",
+            "right": "0"
+          },
+          "Busy": {
+            "direction": "O"
+          },
+          "Done": {
+            "direction": "O"
+          },
+          "error": {
+            "direction": "O"
+          },
+          "Q": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "R": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          }
+        }
+      },
+      "ilconcat_0": {
+        "vlnv": "xilinx.com:inline_hdl:ilconcat:1.0",
+        "parameters": {
+          "IN0_WIDTH": {
+            "value": "1",
+            "value_src": "propagated",
+            "value_mode": "auto"
+          },
+          "IN1_WIDTH": {
+            "value": "1",
+            "value_src": "propagated",
+            "value_mode": "auto"
+          },
+          "IN2_WIDTH": {
+            "value": "1",
+            "value_src": "propagated",
+            "value_mode": "auto"
+          },
+          "IN3_WIDTH": {
+            "value": "4"
+          },
+          "IN4_WIDTH": {
+            "value": "4"
+          },
+          "NUM_PORTS": {
+            "value": "5"
+          }
+        }
+      }
+    },
+    "nets": {
+      "clk_1": {
+        "ports": [
+          "clk",
+          "ila_0/clk",
+          "vio_0/clk",
+          "div_unit_fixed_0/clk"
+        ]
+      },
+      "div_unit_fixed_0_Busy": {
+        "ports": [
+          "div_unit_fixed_0/Busy",
+          "vio_0/probe_in0",
+          "ilconcat_0/In0"
+        ]
+      },
+      "div_unit_fixed_0_Done": {
+        "ports": [
+          "div_unit_fixed_0/Done",
+          "vio_0/probe_in1",
+          "ilconcat_0/In1"
+        ]
+      },
+      "div_unit_fixed_0_Q": {
+        "ports": [
+          "div_unit_fixed_0/Q",
+          "vio_0/probe_in3",
+          "ilconcat_0/In3"
+        ]
+      },
+      "div_unit_fixed_0_R": {
+        "ports": [
+          "div_unit_fixed_0/R",
+          "vio_0/probe_in4",
+          "ilconcat_0/In4"
+        ]
+      },
+      "div_unit_fixed_0_error": {
+        "ports": [
+          "div_unit_fixed_0/error",
+          "vio_0/probe_in2",
+          "ilconcat_0/In2"
+        ]
+      },
+      "ilconcat_0_dout": {
+        "ports": [
+          "ilconcat_0/dout",
+          "ila_0/probe4"
+        ]
+      },
+      "vio_0_probe_out0": {
+        "ports": [
+          "vio_0/probe_out0",
+          "div_unit_fixed_0/rst",
+          "ila_0/probe0"
+        ]
+      },
+      "vio_0_probe_out1": {
+        "ports": [
+          "vio_0/probe_out1",
+          "div_unit_fixed_0/Start",
+          "ila_0/probe1"
+        ]
+      },
+      "vio_0_probe_out2": {
+        "ports": [
+          "vio_0/probe_out2",
+          "div_unit_fixed_0/A",
+          "ila_0/probe2"
+        ]
+      },
+      "vio_0_probe_out3": {
+        "ports": [
+          "vio_0/probe_out3",
+          "div_unit_fixed_0/B",
+          "ila_0/probe3"
+        ]
+      }
+    }
+  }
+}
